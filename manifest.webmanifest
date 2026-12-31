@@ -1,0 +1,9 @@
+{
+  "name": "MOTOJET · Asistente de carburación",
+  "short_name": "MOTOJET",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1117",
+  "theme_color": "#11151b",
+  "description": "Asistente técnico de carburación para motos 2T y 4T."
+}
